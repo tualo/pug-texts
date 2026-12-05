@@ -1,0 +1,20 @@
+{
+  "name": "tualo/pug-texts",
+  "description": "Mandantenspezifische Textbausteine für Pug mit DS-Bearbeitung",
+  "type": "library",
+  "license": "MIT",
+  "version": "1.0.0",
+  "require": {
+    "php": ">=8.2",
+    "tualo/ds": "^1.8",
+    "tualo/dsx": "^1.0.5",
+    "tualo/pug": "^1.4",
+    "league/commonmark": "^2.7"
+  },
+  "autoload": {
+    "psr-4": {
+      "Tualo\\Office\\PugTexts\\": "src/"
+    },
+    "files": ["src/functions.php"]
+  }
+}
