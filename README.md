@@ -10,8 +10,14 @@ composer require tualo/pug-texts
 ./tm install-sql-bsc-scopes --client <mandant>
 ```
 
-Danach die Anwendungsoberfläche wie gewohnt kompilieren und `#pugtexts`
-öffnen. In der Baumansicht kann nach dem Schlüssel gesucht werden. Ein
+Danach mit `./tm compile --client <mandant>` die Anwendungsoberfläche
+kompilieren und `#pugtexts` öffnen. Der DS-Standardlink `#ds/pug_texts`
+öffnet dagegen die normale Tabellenansicht. Falls diese nach einer älteren
+Installation beim Öffnen fehlschlägt, `install-sql-pug-texts` erneut ausführen
+und danach neu kompilieren. Der Installer ergänzt die fehlenden DS-Labels,
+ohne vorhandene Texte oder Labels zu überschreiben.
+
+In der Baumansicht kann nach dem Schlüssel gesucht werden. Ein
 Doppelklick öffnet den Text; `Neu` legt einen weiteren Schlüssel an.
 
 Für den Editor wird der Scope `pugtexts.read` benötigt; zum Speichern
